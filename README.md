@@ -14,10 +14,10 @@ Without Devot, the server fails to start with `E_MCP_APP_NOT_FOUND`.
 
 ## Install
 
-In Claude, open Customize > Plugins > Add marketplace and enter `jma49/devot-plugin`, then install Devot. In Claude Code:
+In Claude, open Customize > Plugins > Add marketplace and enter `devot-notes/devot-plugin`, then install Devot. In Claude Code:
 
 ```
-/plugin install devot --marketplace jma49/devot-plugin
+/plugin install devot --marketplace devot-notes/devot-plugin
 ```
 
 ## Tools
